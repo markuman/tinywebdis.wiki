@@ -40,11 +40,8 @@ Instead of `tcc` you can install `build-essential` and use `gcc` for building to
 ## build
     git clone https://github.com/markuman/tinywebdis
     cd tinywebdis
-    git checkout tinywebdis_0.x
-    git submodule update --init
-    cd luadyad 
-    git submodule update --init
-    cd ..
+    git checkout tinywebdis
+    git submodule update --init --recursive
     ./build.sh tcc # or gcc
 
 ## run tinywebdis
