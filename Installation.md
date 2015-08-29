@@ -6,7 +6,9 @@ Install/build instructions for
 2. TinyWebdis
 3. CherryWebdis
 
-on Linux systems
+on Linux systems.
+
+TinyWebdis and TurboWebdis should be runnable on every operation system where lua (for TinyWebdis) or luajit (for TurboWebdis) are runable.
 
 # TurboWebdis
 
