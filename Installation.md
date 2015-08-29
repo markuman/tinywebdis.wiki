@@ -8,7 +8,7 @@ Install/build instructions for
 
 on Linux systems.
 
-TinyWebdis and TurboWebdis should be runnable on every operation system where lua (for TinyWebdis) or luajit (for TurboWebdis) are runable.
+TinyWebdis and TurboWebdis should be runnable on every operation system where lua (for TinyWebdis) or luajit (for TurboWebdis) are runnable.
 
 # TurboWebdis
 
