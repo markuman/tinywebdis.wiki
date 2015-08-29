@@ -49,6 +49,8 @@ Instead of `tcc` you can install `build-essential` and use `gcc` for building to
 
 # CherryWebdis
 
+This is just a POC. No complete implementation yet!
+
 ## Ubuntu
     sudo apt-get install python3 python3-cherrypy3 python3-pip
     sudo pip3 install redis
